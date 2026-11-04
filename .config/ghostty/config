@@ -1,0 +1,8 @@
+theme = TokyoNight Night
+font-family = "Berkeley Mono Variable"
+font-variation = wght=500
+font-variation = wdth=85
+font-style-bold = false
+font-style-bold-italic = false
+font-synthetic-style = no-bold,no-bold-italic
+font-size = 14
