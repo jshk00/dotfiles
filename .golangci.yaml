@@ -102,25 +102,24 @@ linters:
 
 formatters:
   enable:
+    - goimports
     - gci
-    - golines
+    # - golines
     - gofumpt
   settings:
     gci:
       sections:
         - standard
         - default
-        - blank
-        - dot
         - alias
         - localmodule
       custom-order: true
       no-lex-order: false
-    golines:
-      max-len: 100
-      tab-len: 4
-      shorten-comments: true
-      chain-split-dots: true
+    # golines:
+    #   max-len: 100
+    #   tab-len: 4
+    #   shorten-comments: true
+    #   chain-split-dots: true
     gofumpt:
       extra:
         group-params: true
