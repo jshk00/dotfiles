@@ -41,3 +41,7 @@ vim.opt.termguicolors = true
 -- Set highlight on search, but clear on pressing <Esc> in normal mode
 vim.opt.hlsearch = true
 vim.opt.fcs = "eob: "
+
+vim.treesitter.language.register("json", "jsonl")
+
+vim.opt.messagesopt = "hit-enter,history:500,progress:c,maxheight:50,timeout:4000"

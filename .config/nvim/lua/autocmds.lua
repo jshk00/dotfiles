@@ -14,3 +14,10 @@ vim.api.nvim_create_autocmd("ExitPre", {
 	command = "set guicursor=a:blinkon250-ver100",
 	desc = "Set cursor back to beam when leaving Neovim.",
 })
+
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = { "json", "jsonl" },
+	callback = function()
+		vim.treesitter.start()
+	end,
+})
